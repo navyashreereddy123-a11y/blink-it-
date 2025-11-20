@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --color-background: hsl(0 0% 98%);
+  --color-foreground: hsl(145 5% 10%);
+  
+  --color-primary: hsl(142 76% 36%); /* Fresh Green */
+  --color-primary-foreground: hsl(0 0% 100%);
+  
+  --color-secondary: hsl(45 93% 47%); /* Vibrant Yellow */
+  --color-secondary-foreground: hsl(145 5% 10%);
+  
+  --color-muted: hsl(145 10% 96%);
+  --color-muted-foreground: hsl(145 5% 45%);
+  
+  --color-accent: hsl(142 76% 96%);
+  --color-accent-foreground: hsl(142 76% 36%);
+  
+  --color-destructive: hsl(0 84% 60%);
+  --color-destructive-foreground: hsl(0 0% 98%);
+
+  --color-border: hsl(145 5% 90%);
+  --color-input: hsl(145 5% 90%);
+  --color-ring: hsl(142 76% 36%);
+  
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(145 5% 10%);
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased selection:bg-primary/20 selection:text-primary;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  /* Hide scrollbar but allow scroll */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

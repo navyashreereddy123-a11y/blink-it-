@@ -1,0 +1,9 @@
+Enhance user account, address, and search functionalities for a seamless experience
+
+Integrate UserContext for managing authentication state, addresses, and user profiles. Implement LoginDialog, AccountSheet, and AddressSheet components. Add SearchOverlay for real-time product searching and filtering. Update Header to conditionally render account/login/address UI based on user state.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: cecf6d21-1b02-44e0-ab3d-8b35442772cc
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: 6e9acd64-cc76-45e5-879a-e5663ff94c4f
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/b8f8c19b-704d-4779-8ddc-3dc92bace564/cecf6d21-1b02-44e0-ab3d-8b35442772cc/Pvkiavv
